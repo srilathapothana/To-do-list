@@ -1,0 +1,105 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f4f4f4;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    width: 420px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.top-controls,
+.input-section,
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input, select, button {
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input, select {
+    border: 1px solid #ccc;
+    flex: 1;
+}
+
+button {
+    cursor: pointer;
+    background: #28a745;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+li {
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: gray;
+    background: #ddd;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-meta {
+    font-size: 12px;
+    color: #666;
+}
+
+.task-buttons button {
+    margin-left: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode .container {
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode li {
+    background: #444;
+}
